@@ -1,9 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FHVN91TMYH"></script>
 <script>
@@ -13,8 +10,8 @@
 
   gtag('config', 'G-FHVN91TMYH');
 </script>
-
-<link rel="preload" as="image" href="img/hero-home.webp" type="image/webp" fetchpriority="high" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Favicons — Prana monogram -->
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -25,7 +22,8 @@
   <meta name="theme-color" content="#23201A">
 
 <title>Prana Tattoo, Custom Tattoo Studio in Bondi Beach, Sydney</title>
-<meta name="description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork, micro-realism and black-and-grey realism. Open 10am to 6pm: Monday to Friday by appointment, walk-ins welcome Saturday and Sunday." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork and realism." />
 
   <!-- SEO Phase 3 Task 1: canonical + OpenGraph + Twitter Card -->
   <link rel="canonical" href="https://pranatattoo.com/" />
@@ -33,7 +31,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Prana Tattoo" />
   <meta property="og:title" content="Prana Tattoo, Custom Tattoo Studio in Bondi Beach, Sydney" />
-  <meta property="og:description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork, micro-realism and black-and-grey realism. Open 10am to 6pm: Monday to Friday by appointment, walk-ins welcome Saturday and Sunday." />
+  <meta property="og:description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork and realism." />
   <meta property="og:url" content="https://pranatattoo.com/" />
   <meta property="og:image" content="https://pranatattoo.com/og/home.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -43,10 +41,11 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Prana Tattoo, Custom Tattoo Studio in Bondi Beach, Sydney" />
-  <meta name="twitter:description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork, micro-realism and black-and-grey realism. Open 10am to 6pm: Monday to Friday by appointment, walk-ins welcome Saturday and Sunday." />
+  <meta name="twitter:description" content="Prana Tattoo is a custom tattoo studio in Bondi Beach, Sydney. Seven resident artists working in fine line, blackwork, ornamental, dotwork and realism." />
   <meta name="twitter:image" content="https://pranatattoo.com/og/home.jpg" />
   <meta name="twitter:image:alt" content="Prana Tattoo, custom tattoo studio in Bondi Beach, Sydney" />
 
+<link rel="preload" as="image" href="img/hero-home.webp" type="image/webp" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
@@ -61,6 +60,8 @@
   --accent:       #FF7220;
   --smoke:        #6B5F50;
   --mist:         #A69B89;
+  --hair:         rgba(35, 32, 26, 0.12);
+  --hair-soft:    rgba(35, 32, 26, 0.06);
 
   --max:          1280px;
   --pad-x:        56px;
@@ -82,6 +83,7 @@ body {
 }
 ::selection { background: var(--accent); color: var(--ink); }
 img, svg { display: block; max-width: 100%; }
+img { height: auto; }
 a { color: inherit; text-decoration: none; }
 /* Visually-hidden utility — hidden from sight, still announced + indexed */
 .visually-hidden {
@@ -422,100 +424,111 @@ a { color: inherit; text-decoration: none; }
 /* =======================================================
    SITE FOOTER — added in Phase 3
    ======================================================= */
+
+/* =======================================================
+   FOOTER  (shared) — three tidy groups: studio, explore, artists
+   ======================================================= */
 .site-footer {
   background: var(--bg);
-  padding: 36px 0;
   border-top: 0.5px solid var(--hair);
+  padding: 64px 0 28px;
 }
 .site-footer .container {
-  max-width: 1440px;
+  max-width: var(--max);
   margin: 0 auto;
   padding: 0 var(--pad-x);
 }
-.footer-artists {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px 16px;
-  flex-wrap: wrap;
-  flex: 1;
-  min-width: 0;
+.ft-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr) minmax(0, 2.4fr);
+  gap: 48px 56px;
+  align-items: start;
 }
-.footer-artists a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-family: var(--body);
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--ink);
-  transition: color 0.2s ease;
-}
-.footer-artists a svg {
-  width: 16px;
-  height: 16px;
-  transition: transform 0.25s ease;
-}
-.footer-artists a:hover { color: var(--accent); }
-.footer-artists a:hover svg { transform: rotate(-4deg); }
-@media (max-width: 600px) {
-  .footer-artists { gap: 12px 16px; }
-  .footer-artists a { font-size: 12.5px; gap: 7px; }
-}
-.footer-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.footer-left {
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  flex-wrap: wrap;
-}
-.footer-wordmark {
+.ft-wordmark {
   font-family: var(--display);
   font-weight: 700;
   font-size: 28px;
   letter-spacing: 0.02em;
-  color: var(--ink);
   line-height: 1;
+  color: var(--ink);
 }
-.footer-address {
+.ft-address {
   font-family: var(--body);
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--smoke);
   font-style: normal;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--smoke);
+  margin-top: 18px;
 }
-.footer-right {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-.footer-right a {
+.ft-label {
   font-family: var(--body);
-  font-size: 12.5px;
-  font-weight: 500;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--mist);
+  margin-bottom: 16px;
+}
+.ft-list { list-style: none; }
+.site-footer a {
+  font-family: var(--body);
+  font-size: 13.5px;
   color: var(--ink);
   transition: color 0.2s ease;
+}
+.site-footer a:hover { color: var(--accent); }
+.site-footer a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.ft-explore li + li { margin-top: 10px; }
+.ft-studio-ig {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  margin-top: 16px;
 }
-.footer-right a:hover { color: var(--accent); }
-.footer-right .ig svg { width: 18px; height: 18px; }
+.ft-studio-ig svg, .ft-handle svg { width: 15px; height: 15px; flex-shrink: 0; }
+.ft-artists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+}
+.ft-artists li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid var(--hair);
+}
+.ft-artists .ft-name { font-weight: 500; white-space: nowrap; }
+.ft-artists .ft-handle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--smoke);
+  font-size: 12.5px;
+  min-width: 0;
+}
+.ft-base {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 0.5px solid var(--hair);
+  font-family: var(--body);
+  font-size: 12px;
+  color: var(--mist);
+}
+@media (max-width: 1240px) {
+  .ft-grid { grid-template-columns: 1fr 1fr; gap: 40px 32px; }
+  .ft-col-artists { grid-column: 1 / -1; }
+}
+@media (max-width: 980px) {
+  .site-footer { padding: 48px 0 24px; }
+}
 @media (max-width: 600px) {
-  .footer-row { flex-direction: column; align-items: flex-start; }
-  .footer-left { gap: 24px; }
-}
-@media (max-width: 1390px) {
-  .footer-row { flex-direction: column; align-items: center; gap: 22px; }
-  .footer-left { justify-content: center; }
-  .footer-artists { flex: 0 1 auto; }
-  .footer-right { justify-content: center; }
+  .ft-grid { grid-template-columns: 1fr; gap: 36px; }
+  .ft-explore { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+  .ft-explore li + li { margin-top: 0; }
+  .ft-artists { grid-template-columns: 1fr; }
+  .ft-base { margin-top: 36px; }
 }
 </style>
 
@@ -526,7 +539,7 @@ a { color: inherit; text-decoration: none; }
   "@type": "TattooParlor",
   "@id": "https://pranatattoo.com/#studio",
   "name": "Prana Tattoo",
-  "description": "Custom tattoo studio in Bondi Beach, Sydney. Seven resident artists specialising in fine line, blackwork, ornamental, dotwork, micro-realism and black-and-grey realism.",
+  "description": "Custom tattoo studio in Bondi Beach, Sydney. Seven resident artists specialising in fine line, blackwork, ornamental, dotwork, illustrative and black-and-grey realism.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "101 O'Brien St",
@@ -542,7 +555,15 @@ a { color: inherit; text-decoration: none; }
   },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
     "opens": "10:00",
     "closes": "18:00"
   },
@@ -553,15 +574,64 @@ a { color: inherit; text-decoration: none; }
     {
       "@type": "Person",
       "name": "Charlie Lund",
-      "url": "https://pranatattoo.com/artists/charlie-lund.html"
+      "url": "https://pranatattoo.com/artists/charlie-lund"
     },
     {
       "@type": "Person",
       "name": "Josh Marx",
-      "url": "https://pranatattoo.com/artists/josh-marx.html"
+      "url": "https://pranatattoo.com/artists/josh-marx"
     }
   ],
-  "sameAs": ["https://instagram.com/_pranatattoo.com_"]
+  "sameAs": [
+    "https://instagram.com/_pranatattoo.com_"
+  ],
+  "url": "https://pranatattoo.com/",
+  "image": "https://pranatattoo.com/og/home.jpg",
+  "logo": "https://pranatattoo.com/assets/favicon-512.png",
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Charlie Lund",
+      "jobTitle": "Tattoo Artist and Co-owner",
+      "url": "https://pranatattoo.com/artists/charlie-lund"
+    },
+    {
+      "@type": "Person",
+      "name": "Josh Marx",
+      "jobTitle": "Tattoo Artist and Co-owner",
+      "url": "https://pranatattoo.com/artists/josh-marx"
+    },
+    {
+      "@type": "Person",
+      "name": "Caroline Lindskov",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/caroline-lindskov"
+    },
+    {
+      "@type": "Person",
+      "name": "Konrad Tomimura",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/konrad-tomimura"
+    },
+    {
+      "@type": "Person",
+      "name": "Chris Moit",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/chris-moit"
+    },
+    {
+      "@type": "Person",
+      "name": "Izzy Antonievich",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/izzy-antonievich"
+    },
+    {
+      "@type": "Person",
+      "name": "Louise Sargent",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/louise-sargent"
+    }
+  ]
 }
 </script>
 </head>
@@ -701,8 +771,8 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
     </div>
 
     <div class="hero-actions">
-      <a href="artists.html" class="hero-cta">Find your artist</a>
-      <a href="studio.html"  class="hero-cta">Our story</a>
+      <a href="/artists" class="hero-cta">Find your artist</a>
+      <a href="/studio"  class="hero-cta">Our story</a>
     </div>
 
   </div>
@@ -730,34 +800,34 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
 
     <h2 class="studio-intro-title">A custom tattoo studio in the heart of Bondi&nbsp;Beach.</h2>
 
-    <p class="lede">Prana Tattoo is a private, fine-art tattoo studio in the heart of Bondi Beach, Sydney. Seven resident artists work across varied tattoo styles such as fine line, ornamental, realism, micro-realism, illustrative and black &amp; grey.</p>
+    <p class="lede">Prana Tattoo is a private, fine-art tattoo studio in the heart of Bondi Beach, Sydney. Seven resident artists work across varied tattoo styles such as fine line, ornamental, geometric, realism, illustrative and black &amp; grey.</p>
 
     <h3>The Studio</h3>
 
-    <p>Prana was founded by artists <a href="artists/charlie-lund.html">Charlie Lund</a> and <a href="artists/josh-marx.html">Josh Marx</a>, who own and operate the studio together. What began as their shared vision for a grounded, considered space in Bondi Beach is today home to seven resident artists working under one roof.</p>
+    <p>Prana was founded by artists <a href="/artists/charlie-lund">Charlie Lund</a> and <a href="/artists/josh-marx">Josh Marx</a>, who own and operate the studio together. What began as their shared vision for a grounded, considered space in Bondi Beach is today home to seven resident artists working under one roof.</p>
 
     <h3>How we work</h3>
 
     <p>Each of our seven artists specialises in custom designs, and we work on everything from smaller pieces through to large multi-session pieces.</p>
-    <p>The best way to book is to reach out to each artist directly: have a look through their profile below and get in touch via their <strong>profile page</strong> or their <strong>Instagram</strong>. Each artist runs their own bookings and will respond personally.</p>
+    <p>The best way to book is to reach out to each artist directly: have a look through their profile below and get in touch via their <strong>profile page</strong> or their <strong>Instagram</strong>, or find every artist&rsquo;s booking link on our <a href="/bookings"><strong>bookings page</strong></a>. Each artist runs their own bookings and will respond personally.</p>
 
     <h3>The artists</h3>
 
     <div class="roster">
-      <p><strong><a href="artists/charlie-lund.html">Charlie Lund</a></strong>. Co-owner of Prana. Specialising in illustrative black and grey, realism and custom script. Charlie is also a renowned visual artist with her work being featured at the State Library of New South Wales.</p>
-      <p><strong><a href="artists/josh-marx.html">Josh Marx</a></strong>. Co-owner of Prana. Ornamental, geometry, fine line and blackwork. Also a renowned artist, Josh has a parallel painting practice that informs his unique compositions.</p>
-      <p><strong><a href="artists/caroline-lindskov.html">Caroline Lindskov</a></strong>. Fine line and sacred geometry, rooted in astrology. Caroline draws inspiration from her spiritual practice and yoga teaching to create deeply meaningful works with her clients.</p>
-      <p><strong><a href="artists/konrad-tomimura.html">Konrad Tomimura</a></strong>. Fine line and blackwork. Konrad's unique designs traverse a range of different subject matter, and are always highly sought after.</p>
-      <p><strong><a href="artists/chris-moit.html">Chris Moit</a></strong>. Neo ornamental, black and grey, fine line and geometric. Chris is known for his complex and detailed pieces that flow effortlessly with the body.</p>
-      <p><strong><a href="artists/izzy-antonievich.html">Izzy Antonievich</a></strong>. Fine line, intricate and illustrative. Izzy draws inspiration from the dream world and her practice as a musician to create a distinctive style that has garnered a loyal client base.</p>
-      <p><strong><a href="artists/louise-sargent.html">Louise Sargent</a></strong>. Fine line with Japanese and neo-traditional influence. Louise brings more than ten years of experience from England, balancing intricate detail with strong composition so each piece follows the natural shape of the body.</p>
+      <p><strong><a href="/artists/charlie-lund">Charlie Lund</a></strong>. Co-owner of Prana. Illustrative black and grey, realism, fine line and custom script. Charlie is also a visual artist, with a portrait held in the permanent collection of the State Library of New South Wales.</p>
+      <p><strong><a href="/artists/josh-marx">Josh Marx</a></strong>. Co-owner of Prana. Ornamental, geometric, fine line and blackwork. Josh has a parallel painting practice that informs his compositions.</p>
+      <p><strong><a href="/artists/caroline-lindskov">Caroline Lindskov</a></strong>. Fine line, sacred geometry, dotwork and ornamental, rooted in astrology. Caroline draws on her spiritual practice and yoga teaching to create meaningful work with her clients.</p>
+      <p><strong><a href="/artists/konrad-tomimura">Konrad Tomimura</a></strong>. Fine line, blackwork and illustrative. Konrad&rsquo;s designs range across a wide variety of subject matter, with a focus on intricate detail and smaller compositions.</p>
+      <p><strong><a href="/artists/chris-moit">Chris Moit</a></strong>. Neo-ornamental, black and grey, fine line and geometric. Chris is known for complex, detailed pieces that flow with the body.</p>
+      <p><strong><a href="/artists/izzy-antonievich">Izzy Antonievich</a></strong>. Illustrative, intricate fine line and freehand. Izzy draws on the dream world and her practice as a musician, and often works freehand, directly on the body.</p>
+      <p><strong><a href="/artists/louise-sargent">Louise Sargent</a></strong>. Fine line and illustrative, with Japanese and neo-traditional influence. Louise brings more than ten years of experience from England, balancing intricate detail with strong composition.</p>
     </div>
 
     <h3>Inside the studio</h3>
 
     <p>The studio is a beautiful shared space designed around one thing: making each client comfortable. Well-lit work stations, a relaxed but focused atmosphere, and the time and care to do every piece properly.</p>
     <p>Our standards on hygiene and safety are uncompromising. Single-use needles, sterilised equipment, and the full set of certifications you'd expect from a Sydney studio.</p>
-    <p>Read more about <a href="studio.html">the studio</a>, or have a look through <a href="faqs.html">common questions</a> before booking.</p>
+    <p>Read more about <a href="/studio">the studio</a>, or have a look through <a href="/faqs">common questions</a> before booking.</p>
 
     <div class="find-us">
       <h3>Find us</h3>
@@ -771,40 +841,81 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
 
 <footer class="site-footer">
   <div class="container">
+    <div class="ft-grid">
 
-    <div class="footer-row">
-
-      <div class="footer-left">
-        <div class="footer-wordmark">PRANA</div>
-        <address class="footer-address">
+      <div class="ft-col-studio">
+        <div class="ft-wordmark">PRANA</div>
+        <address class="ft-address">
           101 O&rsquo;Brien St,<br/>
-          Bondi Beach, NSW 2026
+          Bondi Beach, NSW 2026<br/>
+          Open 10am to 6pm, seven days
         </address>
+        <a class="ft-studio-ig" href="https://instagram.com/_pranatattoo.com_" target="_blank" rel="noopener" aria-label="Prana on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@_pranatattoo.com_</span></a>
       </div>
 
-      <div class="footer-artists">
-          <a href="https://instagram.com/whos__charlie" target="_blank" rel="noopener" aria-label="Charlie Lund on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@whos__charlie</span></a>
-          <a href="https://instagram.com/mir_ruh" target="_blank" rel="noopener" aria-label="Josh Marx on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@mir_ruh</span></a>
-          <a href="https://instagram.com/misskalitattoos" target="_blank" rel="noopener" aria-label="Caroline Lindskov on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@misskalitattoos</span></a>
-          <a href="https://instagram.com/konrad.qq" target="_blank" rel="noopener" aria-label="Konrad Tomimura on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@konrad.qq</span></a>
-          <a href="https://instagram.com/_buffa.tt_" target="_blank" rel="noopener" aria-label="Chris Moit on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@_buffa.tt_</span></a>
-          <a href="https://instagram.com/jazz.fantasy" target="_blank" rel="noopener" aria-label="Izzy Antonievich on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@jazz.fantasy</span></a><a href="https://instagram.com/louisesargenttattoos" target="_blank" rel="noopener" aria-label="Louise Sargent on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@louisesargenttattoos</span></a>
-      </div>
+      <nav class="ft-col-explore" aria-label="Footer">
+        <p class="ft-label">Explore</p>
+        <ul class="ft-list ft-explore" role="list">
+          <li><a href="/studio">The Studio</a></li>
+          <li><a href="/artists">Artists</a></li>
+          <li><a href="/bookings">Bookings</a></li>
+          <li><a href="/faqs">FAQs</a></li>
+        </ul>
+      </nav>
 
-      <div class="footer-right">
-        <a href="https://instagram.com/_pranatattoo.com_" class="ig" target="_blank" rel="noopener" aria-label="Prana on Instagram">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
-            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
-            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
-          </svg><span class="handle">@_pranatattoo.com_</span>
-        </a>
-        <a href="faqs.html">FAQs</a>
+      <div class="ft-col-artists">
+        <p class="ft-label">Artists</p>
+        <ul class="ft-list ft-artists" role="list">
+          <li>
+            <a class="ft-name" href="/artists/charlie-lund">Charlie Lund</a>
+            <a class="ft-handle" href="https://instagram.com/whos__charlie" target="_blank" rel="noopener" aria-label="Charlie Lund on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@whos__charlie</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/josh-marx">Josh Marx</a>
+            <a class="ft-handle" href="https://instagram.com/mir_ruh" target="_blank" rel="noopener" aria-label="Josh Marx on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@mir_ruh</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/caroline-lindskov">Caroline Lindskov</a>
+            <a class="ft-handle" href="https://instagram.com/misskalitattoos" target="_blank" rel="noopener" aria-label="Caroline Lindskov on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@misskalitattoos</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/konrad-tomimura">Konrad Tomimura</a>
+            <a class="ft-handle" href="https://instagram.com/konrad.qq" target="_blank" rel="noopener" aria-label="Konrad Tomimura on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@konrad.qq</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/chris-moit">Chris Moit</a>
+            <a class="ft-handle" href="https://instagram.com/_buffa.tt_" target="_blank" rel="noopener" aria-label="Chris Moit on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@_buffa.tt_</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/izzy-antonievich">Izzy Antonievich</a>
+            <a class="ft-handle" href="https://instagram.com/jazz.fantasy" target="_blank" rel="noopener" aria-label="Izzy Antonievich on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@jazz.fantasy</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/louise-sargent">Louise Sargent</a>
+            <a class="ft-handle" href="https://instagram.com/louisesargenttattoos" target="_blank" rel="noopener" aria-label="Louise Sargent on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@louisesargenttattoos</span></a>
+          </li>
+        </ul>
       </div>
 
     </div>
+    <p class="ft-base">&copy; 2026 Prana Tattoo</p>
   </div>
 </footer>
 
+<script>
+/* Local preview only: when the site is opened straight from a folder
+   (file://), map clean URLs like /artists to their .html files.
+   Does nothing on the live site. */
+if (location.protocol === 'file:') {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="/"]');
+    if (!a) return;
+    e.preventDefault();
+    var p = a.getAttribute('href').split('#')[0];
+    var root = /\/artists\/[^\/]+\.html$/.test(location.pathname) ? '../' : './';
+    location.href = root + (p === '/' ? 'index.html' : p.slice(1) + '.html');
+  });
+}
+</script>
 </body>
 </html>

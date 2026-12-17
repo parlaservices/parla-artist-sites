@@ -1,10 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-<!-- .js hook: gates the carousel reveal on scripting being available -->
 <script>document.documentElement.classList.add('js');</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FHVN91TMYH"></script>
@@ -15,8 +11,9 @@
 
   gtag('config', 'G-FHVN91TMYH');
 </script>
-
-<link rel="preload" as="image" imagesrcset="img/konrad/portfolio-01-480.webp 480w, img/konrad/portfolio-01-768.webp 768w, img/konrad/portfolio-01.webp 900w" imagesizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw" type="image/webp" fetchpriority="high" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preload" as="image" imagesrcset="img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork-480.webp 480w, img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork-768.webp 768w, img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork.webp 900w" imagesizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw" type="image/webp" fetchpriority="high" />
   <!-- Favicons — Prana monogram -->
   <link rel="icon" href="../assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -26,17 +23,18 @@
   <link rel="manifest" href="../assets/site.webmanifest">
   <meta name="theme-color" content="#23201A">
 
-<title>Konrad Tomimura, Fine Line & Blackwork Tattoo Artist | Prana Tattoo Bondi</title>
-<meta name="description" content="Konrad Tomimura is a fine line and blackwork tattoo artist at Prana Tattoo, Bondi Beach. Five years tattooing, specialising in intricate small-scale composition." />
+<title>Konrad Tomimura, Fine Line &amp; Blackwork Tattoos | Prana Tattoo</title>
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="description" content="Konrad Tomimura is a tattoo artist at Prana Tattoo, Bondi Beach, working in fine line, blackwork and illustrative tattooing." />
 
   <!-- SEO Phase 3 Task 1: canonical + OpenGraph + Twitter Card -->
-  <link rel="canonical" href="https://pranatattoo.com/artists/konrad-tomimura.html" />
+  <link rel="canonical" href="https://pranatattoo.com/artists/konrad-tomimura" />
 
   <meta property="og:type" content="profile" />
   <meta property="og:site_name" content="Prana Tattoo" />
-  <meta property="og:title" content="Konrad Tomimura, Fine Line & Blackwork Tattoo Artist | Prana Tattoo Bondi" />
-  <meta property="og:description" content="Konrad Tomimura is a fine line and blackwork tattoo artist at Prana Tattoo, Bondi Beach. Five years tattooing, specialising in intricate small-scale composition." />
-  <meta property="og:url" content="https://pranatattoo.com/artists/konrad-tomimura.html" />
+  <meta property="og:title" content="Konrad Tomimura, Fine Line &amp; Blackwork Tattoos | Prana Tattoo" />
+  <meta property="og:description" content="Konrad Tomimura is a tattoo artist at Prana Tattoo, Bondi Beach, working in fine line, blackwork and illustrative tattooing." />
+  <meta property="og:url" content="https://pranatattoo.com/artists/konrad-tomimura" />
   <meta property="og:image" content="https://pranatattoo.com/og/konrad-hero.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -44,8 +42,8 @@
   <meta property="og:locale" content="en_AU" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Konrad Tomimura, Fine Line & Blackwork Tattoo Artist | Prana Tattoo Bondi" />
-  <meta name="twitter:description" content="Konrad Tomimura is a fine line and blackwork tattoo artist at Prana Tattoo, Bondi Beach. Five years tattooing, specialising in intricate small-scale composition." />
+  <meta name="twitter:title" content="Konrad Tomimura, Fine Line &amp; Blackwork Tattoos | Prana Tattoo" />
+  <meta name="twitter:description" content="Konrad Tomimura is a tattoo artist at Prana Tattoo, Bondi Beach, working in fine line, blackwork and illustrative tattooing." />
   <meta name="twitter:image" content="https://pranatattoo.com/og/konrad-hero.jpg" />
   <meta name="twitter:image:alt" content="Konrad Tomimura, tattoo artist at Prana Tattoo, Bondi Beach" />
 
@@ -103,6 +101,7 @@ body {
 }
 ::selection { background: var(--accent); color: var(--ink); }
 img, svg { display: block; max-width: 100%; }
+img { height: auto; }
 button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
 a { color: inherit; text-decoration: none; }
 
@@ -252,8 +251,7 @@ a { color: inherit; text-decoration: none; }
   object-fit: cover;
 }
 /* Carousel reveal: images fade in with a left-to-right drift as they decode.
-   Gated on .js so a scripting failure can never hide the work. The first slide
-   is exempt so it is never painted at opacity 0 and stays a clean LCP candidate. */
+   Gated on .js so a scripting failure can never hide the work. */
 .js .portfolio-slide:not(:first-child) img {
   opacity: 0;
   transform: translateX(-14px);
@@ -426,6 +424,31 @@ a { color: inherit; text-decoration: none; }
 }
 .bio-text + .bio-text { margin-top: 18px; }
 
+/* Desktop: one wider column (780px of text) */
+@media (min-width: 981px) {
+  .bio-block { max-width: 892px; }
+}
+
+/* Mobile: first paragraph, then "Read more" */
+.bio-more { display: none; }
+@media (max-width: 600px) {
+  .bio-block.is-collapsed .bio-text:nth-of-type(n+2) { display: none; }
+  .bio-block.has-more .bio-more {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 20px;
+    padding: 6px 0;
+    font-family: var(--body);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    border-bottom: 1px solid var(--ink);
+  }
+  .bio-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+}
+
 /* =======================================================
    FEATURE + QUOTE — image alongside the artist's voice
    ======================================================= */
@@ -547,61 +570,6 @@ a { color: inherit; text-decoration: none; }
 /* =======================================================
    FOOTER
    ======================================================= */
-.site-footer {
-  background: var(--bg);
-  padding: 36px 0;
-  border-top: 0.5px solid var(--hair);
-}
-.site-footer .container {
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 0 var(--pad-x);
-}
-.footer-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.footer-left {
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  flex-wrap: wrap;
-}
-.footer-wordmark {
-  font-family: var(--display);
-  font-weight: 700;
-  font-size: 28px;
-  letter-spacing: 0.02em;
-  color: var(--ink);
-  line-height: 1;
-}
-.footer-address {
-  font-family: var(--body);
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--smoke);
-  font-style: normal;
-}
-.footer-right {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-.footer-right a {
-  font-family: var(--body);
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--ink);
-  transition: color 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-.footer-right a:hover { color: var(--accent); }
-.footer-right .ig svg { width: 18px; height: 18px; }
 
 /* =======================================================
    RESPONSIVE
@@ -635,7 +603,6 @@ a { color: inherit; text-decoration: none; }
   .quote-mark { font-size: 48px; }
   .ig-section { padding: 40px 0 72px; gap: 24px; }
 
-  .footer-left { gap: 24px; }
 }
 @media (max-width: 600px) {
   :root { --pad-x: 20px; }
@@ -655,7 +622,6 @@ a { color: inherit; text-decoration: none; }
 
   .feature-quote-section { padding: 48px 0 48px; }
   .feature-image { max-width: 100%; }
-  .footer-row { flex-direction: column; align-items: flex-start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -700,44 +666,132 @@ a { color: inherit; text-decoration: none; }
   object-position: 60% 50%;
 }
 
-/* Footer: artist IG links — inline member of .footer-row */
-.footer-artists {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px 16px;
-  flex-wrap: wrap;
-  flex: 1;
-  min-width: 0;
+
+/* Nav: four links — tighten spacing on small screens so they fit */
+@media (max-width: 600px) {
+  .nav { gap: 14px; }
+  .nav-links { gap: 11px; }
+  .nav-link { font-size: 10px; letter-spacing: 0.1em; white-space: nowrap; }
+  .nav-links li::before { margin-right: 7px; }
 }
-.footer-artists a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+@media (max-width: 380px) {
+  .nav { gap: 10px; }
+  .brand { width: 36px; height: 36px; }
+  .nav-links { gap: 7px; }
+  .nav-link { font-size: 9px; letter-spacing: 0.05em; }
+  .nav-links li::before { margin-right: 4px; }
+}
+@media (max-width: 340px) {
+  .nav-links { gap: 12px; }
+  .nav-links li::before { display: none; }
+}
+
+/* =======================================================
+   FOOTER  (shared) — three tidy groups: studio, explore, artists
+   ======================================================= */
+.site-footer {
+  background: var(--bg);
+  border-top: 0.5px solid var(--hair);
+  padding: 64px 0 28px;
+}
+.site-footer .container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+}
+.ft-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr) minmax(0, 2.4fr);
+  gap: 48px 56px;
+  align-items: start;
+}
+.ft-wordmark {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--ink);
+}
+.ft-address {
   font-family: var(--body);
-  font-size: 12.5px;
-  font-weight: 500;
+  font-style: normal;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--smoke);
+  margin-top: 18px;
+}
+.ft-label {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--mist);
+  margin-bottom: 16px;
+}
+.ft-list { list-style: none; }
+.site-footer a {
+  font-family: var(--body);
+  font-size: 13.5px;
   color: var(--ink);
   transition: color 0.2s ease;
 }
-.footer-artists a svg {
-  width: 16px;
-  height: 16px;
-  transition: transform 0.25s ease;
+.site-footer a:hover { color: var(--accent); }
+.site-footer a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.ft-explore li + li { margin-top: 10px; }
+.ft-studio-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
 }
-.footer-artists a:hover { color: var(--accent); }
-.footer-artists a:hover svg { transform: rotate(-4deg); }
+.ft-studio-ig svg, .ft-handle svg { width: 15px; height: 15px; flex-shrink: 0; }
+.ft-artists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+}
+.ft-artists li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid var(--hair);
+}
+.ft-artists .ft-name { font-weight: 500; white-space: nowrap; }
+.ft-artists .ft-handle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--smoke);
+  font-size: 12.5px;
+  min-width: 0;
+}
+.ft-base {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 0.5px solid var(--hair);
+  font-family: var(--body);
+  font-size: 12px;
+  color: var(--mist);
+}
+@media (max-width: 1240px) {
+  .ft-grid { grid-template-columns: 1fr 1fr; gap: 40px 32px; }
+  .ft-col-artists { grid-column: 1 / -1; }
+}
+@media (max-width: 980px) {
+  .site-footer { padding: 48px 0 24px; }
+}
 @media (max-width: 600px) {
-  .footer-artists { gap: 12px 16px; }
-  .footer-artists a { font-size: 12.5px; gap: 7px; }
+  .ft-grid { grid-template-columns: 1fr; gap: 36px; }
+  .ft-explore { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+  .ft-explore li + li { margin-top: 0; }
+  .ft-artists { grid-template-columns: 1fr; }
+  .ft-base { margin-top: 36px; }
 }
-
-@media (max-width: 1390px) {
-  .footer-row { flex-direction: column; align-items: center; gap: 22px; }
-  .footer-left { justify-content: center; }
-  .footer-artists { flex: 0 1 auto; }
-  .footer-right { justify-content: center; }
-}
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 </style>
 
 <!-- SEO Phase 1: LocalBusiness schema -->
@@ -747,7 +801,7 @@ a { color: inherit; text-decoration: none; }
   "@type": "TattooParlor",
   "@id": "https://pranatattoo.com/#studio",
   "name": "Prana Tattoo",
-  "description": "Custom tattoo studio in Bondi Beach, Sydney. Seven resident artists specialising in fine line, blackwork, ornamental, dotwork, micro-realism and black-and-grey realism.",
+  "description": "Custom tattoo studio in Bondi Beach, Sydney. Seven resident artists specialising in fine line, blackwork, ornamental, dotwork, illustrative and black-and-grey realism.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "101 O'Brien St",
@@ -763,7 +817,15 @@ a { color: inherit; text-decoration: none; }
   },
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
     "opens": "10:00",
     "closes": "18:00"
   },
@@ -774,15 +836,64 @@ a { color: inherit; text-decoration: none; }
     {
       "@type": "Person",
       "name": "Charlie Lund",
-      "url": "https://pranatattoo.com/artists/charlie-lund.html"
+      "url": "https://pranatattoo.com/artists/charlie-lund"
     },
     {
       "@type": "Person",
       "name": "Josh Marx",
-      "url": "https://pranatattoo.com/artists/josh-marx.html"
+      "url": "https://pranatattoo.com/artists/josh-marx"
     }
   ],
-  "sameAs": ["https://instagram.com/_pranatattoo.com_"]
+  "sameAs": [
+    "https://instagram.com/_pranatattoo.com_"
+  ],
+  "url": "https://pranatattoo.com/",
+  "image": "https://pranatattoo.com/og/home.jpg",
+  "logo": "https://pranatattoo.com/assets/favicon-512.png",
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Charlie Lund",
+      "jobTitle": "Tattoo Artist and Co-owner",
+      "url": "https://pranatattoo.com/artists/charlie-lund"
+    },
+    {
+      "@type": "Person",
+      "name": "Josh Marx",
+      "jobTitle": "Tattoo Artist and Co-owner",
+      "url": "https://pranatattoo.com/artists/josh-marx"
+    },
+    {
+      "@type": "Person",
+      "name": "Caroline Lindskov",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/caroline-lindskov"
+    },
+    {
+      "@type": "Person",
+      "name": "Konrad Tomimura",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/konrad-tomimura"
+    },
+    {
+      "@type": "Person",
+      "name": "Chris Moit",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/chris-moit"
+    },
+    {
+      "@type": "Person",
+      "name": "Izzy Antonievich",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/izzy-antonievich"
+    },
+    {
+      "@type": "Person",
+      "name": "Louise Sargent",
+      "jobTitle": "Tattoo Artist",
+      "url": "https://pranatattoo.com/artists/louise-sargent"
+    }
+  ]
 }
 </script>
 
@@ -791,20 +902,50 @@ a { color: inherit; text-decoration: none; }
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://pranatattoo.com/artists/konrad-tomimura#person",
   "name": "Konrad Tomimura",
+  "url": "https://pranatattoo.com/artists/konrad-tomimura",
+  "image": "https://pranatattoo.com/og/konrad-hero.jpg",
+  "mainEntityOfPage": "https://pranatattoo.com/artists/konrad-tomimura",
   "jobTitle": "Tattoo Artist",
-  "description": "Fine line and blackwork tattoo artist at Prana Tattoo, Bondi Beach. Specialises in intricate small-scale composition.",
+  "description": "Konrad Tomimura is a tattoo artist at Prana Tattoo, Bondi Beach, working in fine line, blackwork and illustrative tattooing.",
   "worksFor": {
     "@type": "TattooParlor",
     "@id": "https://pranatattoo.com/#studio"
   },
   "knowsAbout": [
     "Fine Line Tattooing",
-    "Blackwork",
+    "Blackwork Tattooing",
     "Illustrative Tattooing"
   ],
   "sameAs": [
     "https://instagram.com/konrad.qq"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Prana Tattoo",
+      "item": "https://pranatattoo.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tattoo Artists",
+      "item": "https://pranatattoo.com/artists"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Konrad Tomimura",
+      "item": "https://pranatattoo.com/artists/konrad-tomimura"
+    }
   ]
 }
 </script>
@@ -818,7 +959,7 @@ a { color: inherit; text-decoration: none; }
   <div class="container">
     <nav class="nav" aria-label="Primary">
 
-      <a href="../index.html" class="brand" aria-label="Prana, home">
+      <a href="/" class="brand" aria-label="Prana, home">
         <svg class="brand-mark" viewBox="0 0 1448 2731" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g transform="translate(0,2731) scale(0.1,-0.1)" fill="currentColor"><path d="M8320 27001 c-138 -92 -275 -193 -325 -240 -22 -21 -168 -136 -325
 -256 -157 -120 -312 -239 -345 -265 -63 -48 -789 -608 -2080 -1601 -418 -322
 -868 -668 -1000 -770 -258 -199 -374 -286 -418 -314 -26 -17 -52 -17 -605 0
@@ -938,9 +1079,10 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
       </a>
 
       <ul class="nav-links" role="list">
-        <li><a href="../studio.html" class="nav-link">The Studio</a></li>
-        <li><a href="../artists.html" class="nav-link is-active" aria-current="page">Artists</a></li>
-        <li><a href="../faqs.html" class="nav-link">FAQs</a></li>
+        <li><a href="/studio" class="nav-link">The Studio</a></li>
+        <li><a href="/artists" class="nav-link is-active" aria-current="page">Artists</a></li>
+        <li><a href="/bookings" class="nav-link">Bookings</a></li>
+        <li><a href="/faqs" class="nav-link">FAQs</a></li>
       </ul>
 
     </nav>
@@ -954,7 +1096,7 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
        ============================================================ -->
   <section class="profile-title">
     <div class="container">
-      <a href="../artists.html" class="breadcrumb">Artists</a>
+      <a href="/artists" class="breadcrumb">Artists</a>
       <h1 class="artist-title">Konrad Tomimura</h1>
       <ul class="specialties" role="list">
         <li>Fine Line</li>
@@ -968,6 +1110,7 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
        PORTFOLIO CAROUSEL
        ============================================================ -->
   <section class="portfolio-section" aria-label="Portfolio">
+    <h2 class="visually-hidden">Konrad Tomimura&rsquo;s tattoo portfolio</h2>
 
     <button class="carousel-btn prev" aria-label="Previous works" data-carousel="prev">
       <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -978,74 +1121,74 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
     <div class="portfolio-track" role="region" aria-label="Konrad's recent work" tabindex="0">
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" srcset="img/konrad/portfolio-01-480.webp 480w, img/konrad/portfolio-01-768.webp 768w, img/konrad/portfolio-01.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img src="img/konrad/portfolio-01.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork-480.webp 480w, img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork-768.webp 768w, img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img src="img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork.jpg" alt="Two duelling cowboy figures back tattoo in blackwork by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" srcset="img/konrad/portfolio-02-480.webp 480w, img/konrad/portfolio-02-768.webp 768w, img/konrad/portfolio-02.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img src="img/konrad/portfolio-02.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-sacred-heart-with-flames-and-crown-of-thorns-sternum-tat-480.webp 480w, img/konrad/konrad-tomimura-sacred-heart-with-flames-and-crown-of-thorns-sternum-tat-768.webp 768w, img/konrad/konrad-tomimura-sacred-heart-with-flames-and-crown-of-thorns-sternum-tat.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img src="img/konrad/konrad-tomimura-sacred-heart-with-flames-and-crown-of-thorns-sternum-tat.jpg" alt="Sacred heart with flames and crown of thorns sternum tattoo in black and grey by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" srcset="img/konrad/portfolio-03-480.webp 480w, img/konrad/portfolio-03-768.webp 768w, img/konrad/portfolio-03.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img src="img/konrad/portfolio-03.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-chrome-robotic-figure-back-tattoo-in-fine-line-480.webp 480w, img/konrad/konrad-tomimura-chrome-robotic-figure-back-tattoo-in-fine-line-768.webp 768w, img/konrad/konrad-tomimura-chrome-robotic-figure-back-tattoo-in-fine-line.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img src="img/konrad/konrad-tomimura-chrome-robotic-figure-back-tattoo-in-fine-line.jpg" alt="Chrome robotic figure back tattoo in fine line by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" srcset="img/konrad/portfolio-04-480.webp 480w, img/konrad/portfolio-04-768.webp 768w, img/konrad/portfolio-04.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img src="img/konrad/portfolio-04.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-fine-line-wildflower-stem-tattoo-on-ribs-480.webp 480w, img/konrad/konrad-tomimura-fine-line-wildflower-stem-tattoo-on-ribs-768.webp 768w, img/konrad/konrad-tomimura-fine-line-wildflower-stem-tattoo-on-ribs.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img src="img/konrad/konrad-tomimura-fine-line-wildflower-stem-tattoo-on-ribs.jpg" alt="Fine line wildflower stem tattoo on ribs by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-05-480.webp 480w, img/konrad/portfolio-05-768.webp 768w, img/konrad/portfolio-05.webp 1200w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-05.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-bear-playing-golf-illustrative-fine-line-tattoo-480.webp 480w, img/konrad/konrad-tomimura-bear-playing-golf-illustrative-fine-line-tattoo-768.webp 768w, img/konrad/konrad-tomimura-bear-playing-golf-illustrative-fine-line-tattoo.webp 1200w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-bear-playing-golf-illustrative-fine-line-tattoo.jpg" alt="Bear playing golf illustrative fine line tattoo by Konrad Tomimura" decoding="async" width="1200" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-06-480.webp 480w, img/konrad/portfolio-06-768.webp 768w, img/konrad/portfolio-06.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-06.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-surreal-scene-of-two-figures-seated-at-a-table-illustrat-480.webp 480w, img/konrad/konrad-tomimura-surreal-scene-of-two-figures-seated-at-a-table-illustrat-768.webp 768w, img/konrad/konrad-tomimura-surreal-scene-of-two-figures-seated-at-a-table-illustrat.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-surreal-scene-of-two-figures-seated-at-a-table-illustrat.jpg" alt="Surreal scene of two figures seated at a table, illustrative black and grey tattoo by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-07-480.webp 480w, img/konrad/portfolio-07-768.webp 768w, img/konrad/portfolio-07.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-07.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-figure-framed-in-a-keyhole-blackwork-arm-tattoo-480.webp 480w, img/konrad/konrad-tomimura-figure-framed-in-a-keyhole-blackwork-arm-tattoo-768.webp 768w, img/konrad/konrad-tomimura-figure-framed-in-a-keyhole-blackwork-arm-tattoo.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-figure-framed-in-a-keyhole-blackwork-arm-tattoo.jpg" alt="Figure framed in a keyhole, blackwork arm tattoo by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-08-480.webp 480w, img/konrad/portfolio-08-768.webp 768w, img/konrad/portfolio-08.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-08.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-figure-falling-from-a-ladder-blackwork-back-tattoo-480.webp 480w, img/konrad/konrad-tomimura-figure-falling-from-a-ladder-blackwork-back-tattoo-768.webp 768w, img/konrad/konrad-tomimura-figure-falling-from-a-ladder-blackwork-back-tattoo.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-figure-falling-from-a-ladder-blackwork-back-tattoo.jpg" alt="Figure falling from a ladder, blackwork back tattoo by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-09-480.webp 480w, img/konrad/portfolio-09-768.webp 768w, img/konrad/portfolio-09.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-09.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-gothic-castle-and-script-forearm-sleeve-tattoo-in-fine-l-480.webp 480w, img/konrad/konrad-tomimura-gothic-castle-and-script-forearm-sleeve-tattoo-in-fine-l-768.webp 768w, img/konrad/konrad-tomimura-gothic-castle-and-script-forearm-sleeve-tattoo-in-fine-l.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-gothic-castle-and-script-forearm-sleeve-tattoo-in-fine-l.jpg" alt="Gothic castle and script forearm sleeve tattoo in fine line by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-10-480.webp 480w, img/konrad/portfolio-10-768.webp 768w, img/konrad/portfolio-10.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-10.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-fine-line-flowers-in-a-greek-vase-forearm-tattoo-480.webp 480w, img/konrad/konrad-tomimura-fine-line-flowers-in-a-greek-vase-forearm-tattoo-768.webp 768w, img/konrad/konrad-tomimura-fine-line-flowers-in-a-greek-vase-forearm-tattoo.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-fine-line-flowers-in-a-greek-vase-forearm-tattoo.jpg" alt="Fine line flowers in a Greek vase forearm tattoo by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-11-480.webp 480w, img/konrad/portfolio-11-768.webp 768w, img/konrad/portfolio-11.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-11.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-hooded-figure-in-an-ornate-baroque-frame-blackwork-thigh-480.webp 480w, img/konrad/konrad-tomimura-hooded-figure-in-an-ornate-baroque-frame-blackwork-thigh-768.webp 768w, img/konrad/konrad-tomimura-hooded-figure-in-an-ornate-baroque-frame-blackwork-thigh.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-hooded-figure-in-an-ornate-baroque-frame-blackwork-thigh.jpg" alt="Hooded figure in an ornate baroque frame, blackwork thigh tattoo by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
       <div class="portfolio-slide">
         <picture>
-          <source type="image/webp" data-srcset="img/konrad/portfolio-12-480.webp 480w, img/konrad/portfolio-12-768.webp 768w, img/konrad/portfolio-12.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
-          <img data-src="img/konrad/portfolio-12.jpg" alt="Tattoo by Konrad Tomimura" decoding="async">
+          <source type="image/webp" srcset="img/konrad/konrad-tomimura-two-standing-figures-in-blackwork-on-ribs-480.webp 480w, img/konrad/konrad-tomimura-two-standing-figures-in-blackwork-on-ribs-768.webp 768w, img/konrad/konrad-tomimura-two-standing-figures-in-blackwork-on-ribs.webp 900w" sizes="(max-width: 600px) 80vw, (max-width: 980px) 50vw, 25vw">
+          <img loading="lazy" src="img/konrad/konrad-tomimura-two-standing-figures-in-blackwork-on-ribs.jpg" alt="Two standing figures in blackwork on ribs by Konrad Tomimura" decoding="async" width="900" height="1200">
         </picture>
       </div>
     </div>
@@ -1074,9 +1217,13 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
        BIO — third person prose
        ============================================================ -->
   <section class="bio-section" aria-label="About Konrad">
+    <h2 class="visually-hidden">About Konrad Tomimura</h2>
     <div class="bio-block">
-      <p class="bio-text">Konrad Tomimura is a fine line and blackwork tattoo artist based in Bondi Beach. Since beginning his professional journey in 2020, he&rsquo;s become a sought-after artist, valued particularly for his refined approach to intricate details and smaller compositions.</p>
-      <p class="bio-text">Drawing on his keen illustrative eye and five years of dedicated practice, Konrad creates tattoos that are unique and marked by genuine artistry inspired by subculture. He thrives on exploring new creative avenues and finds inspiration in the collaborative process, working closely with clients to translate their individual ideas into beautifully realised tattoos.</p>
+      <p class="bio-text">Konrad Tomimura is a Sydney tattoo artist based at Prana Tattoo in Bondi Beach, specialising in fine line tattoos, blackwork, illustrative tattooing and custom designs. Since beginning his professional tattooing journey in 2020, Konrad has developed a distinctive illustrative style recognised for intricate detail, refined linework and carefully considered smaller compositions.</p>
+      <p class="bio-text">His work explores a diverse range of subject matter, combining precision, creativity and a strong illustrative eye. Inspired by subculture, contemporary art and the collaborative nature of tattooing, Konrad approaches every design with an open creative perspective.</p>
+      <p class="bio-text">Whether the piece is big or small, simple or detailed, he focuses on producing original artwork designed to complement the body and stand the test of time.</p>
+      <p class="bio-text">Based at Prana Tattoo in Bondi Beach, Konrad welcomes enquiries for fine line, blackwork, illustrative and custom black ink tattoos in Sydney.</p>
+      <button class="bio-more" type="button" aria-expanded="false">Read more</button>
     </div>
   </section>
 
@@ -1091,7 +1238,7 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
       <figure class="feature-image">
         <picture>
           <source type="image/webp" srcset="img/konrad/hero-600.webp 600w, img/konrad/hero.webp 1200w" sizes="(max-width: 980px) 92vw, 576px">
-          <img src="img/konrad/hero.jpg" alt="Konrad Tomimura tattooing a client at Prana Tattoo studio" loading="lazy" decoding="async">
+          <img src="img/konrad/hero.jpg" alt="Konrad Tomimura tattooing a client at Prana Tattoo studio" loading="lazy" decoding="async" width="1200" height="1200">
         </picture>
       </figure>
 
@@ -1136,38 +1283,64 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
      ============================================================ -->
 <footer class="site-footer">
   <div class="container">
+    <div class="ft-grid">
 
-    <div class="footer-row">
-
-      <div class="footer-left">
-        <div class="footer-wordmark">PRANA</div>
-        <address class="footer-address">
+      <div class="ft-col-studio">
+        <div class="ft-wordmark">PRANA</div>
+        <address class="ft-address">
           101 O&rsquo;Brien St,<br/>
-          Bondi Beach, NSW 2026
+          Bondi Beach, NSW 2026<br/>
+          Open 10am to 6pm, seven days
         </address>
+        <a class="ft-studio-ig" href="https://instagram.com/_pranatattoo.com_" target="_blank" rel="noopener" aria-label="Prana on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@_pranatattoo.com_</span></a>
       </div>
 
-      <div class="footer-artists">
-          <a href="https://instagram.com/whos__charlie" target="_blank" rel="noopener" aria-label="Charlie Lund on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@whos__charlie</span></a>
-          <a href="https://instagram.com/mir_ruh" target="_blank" rel="noopener" aria-label="Josh Marx on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@mir_ruh</span></a>
-          <a href="https://instagram.com/misskalitattoos" target="_blank" rel="noopener" aria-label="Caroline Lindskov on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@misskalitattoos</span></a>
-          <a href="https://instagram.com/konrad.qq" target="_blank" rel="noopener" aria-label="Konrad Tomimura on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@konrad.qq</span></a>
-          <a href="https://instagram.com/_buffa.tt_" target="_blank" rel="noopener" aria-label="Chris Moit on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@_buffa.tt_</span></a>
-          <a href="https://instagram.com/jazz.fantasy" target="_blank" rel="noopener" aria-label="Izzy Antonievich on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@jazz.fantasy</span></a><a href="https://instagram.com/louisesargenttattoos" target="_blank" rel="noopener" aria-label="Louise Sargent on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span class="handle">@louisesargenttattoos</span></a>
-      </div>
+      <nav class="ft-col-explore" aria-label="Footer">
+        <p class="ft-label">Explore</p>
+        <ul class="ft-list ft-explore" role="list">
+          <li><a href="/studio">The Studio</a></li>
+          <li><a href="/artists">Artists</a></li>
+          <li><a href="/bookings">Bookings</a></li>
+          <li><a href="/faqs">FAQs</a></li>
+        </ul>
+      </nav>
 
-      <div class="footer-right">
-        <a href="https://instagram.com/_pranatattoo.com_" class="ig" target="_blank" rel="noopener" aria-label="Prana on Instagram">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
-            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
-            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
-          </svg><span class="handle">@_pranatattoo.com_</span>
-        </a>
-        <a href="../faqs.html">FAQs</a>
+      <div class="ft-col-artists">
+        <p class="ft-label">Artists</p>
+        <ul class="ft-list ft-artists" role="list">
+          <li>
+            <a class="ft-name" href="/artists/charlie-lund">Charlie Lund</a>
+            <a class="ft-handle" href="https://instagram.com/whos__charlie" target="_blank" rel="noopener" aria-label="Charlie Lund on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@whos__charlie</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/josh-marx">Josh Marx</a>
+            <a class="ft-handle" href="https://instagram.com/mir_ruh" target="_blank" rel="noopener" aria-label="Josh Marx on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@mir_ruh</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/caroline-lindskov">Caroline Lindskov</a>
+            <a class="ft-handle" href="https://instagram.com/misskalitattoos" target="_blank" rel="noopener" aria-label="Caroline Lindskov on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@misskalitattoos</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/konrad-tomimura">Konrad Tomimura</a>
+            <a class="ft-handle" href="https://instagram.com/konrad.qq" target="_blank" rel="noopener" aria-label="Konrad Tomimura on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@konrad.qq</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/chris-moit">Chris Moit</a>
+            <a class="ft-handle" href="https://instagram.com/_buffa.tt_" target="_blank" rel="noopener" aria-label="Chris Moit on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@_buffa.tt_</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/izzy-antonievich">Izzy Antonievich</a>
+            <a class="ft-handle" href="https://instagram.com/jazz.fantasy" target="_blank" rel="noopener" aria-label="Izzy Antonievich on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@jazz.fantasy</span></a>
+          </li>
+          <li>
+            <a class="ft-name" href="/artists/louise-sargent">Louise Sargent</a>
+            <a class="ft-handle" href="https://instagram.com/louisesargenttattoos" target="_blank" rel="noopener" aria-label="Louise Sargent on Instagram"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@louisesargenttattoos</span></a>
+          </li>
+        </ul>
       </div>
 
     </div>
+    <p class="ft-base">&copy; 2026 Prana Tattoo</p>
   </div>
 </footer>
 
@@ -1210,10 +1383,8 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
 
 
 <script>
-/* Carousel loading: hydrate slides as they approach the viewport, and reveal
-   each image with a left-to-right drift once it has decoded. Slide 1 is painted
-   immediately rather than faded, so it stays a valid LCP candidate for the
-   preload hint in the document head to accelerate. */
+/* Carousel loading: every image is a real link in the page (so search
+   engines can fetch it) and loads lazily; reveal each as it decodes. */
 (function () {
   var slides = Array.prototype.slice.call(document.querySelectorAll('.portfolio-slide'));
   if (!slides.length) return;
@@ -1223,13 +1394,13 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
     var show = function () { img.classList.add('is-revealed'); };
     if (img.decode) { img.decode().then(show, show); } else { show(); }
   }
-  /* Reveal on load *or* error: a broken image must never leave the slide
-     stranded at opacity 0, since the CSS has already hidden it. */
   function arm(img) {
     if (!img) return;
-    if (img.complete && img.currentSrc) { reveal(img); return; }
-    img.addEventListener('load',  function () { reveal(img); }, { once: true });
-    img.addEventListener('error', function () { reveal(img); }, { once: true });
+    if (img.complete && img.currentSrc) { reveal(img); }
+    else {
+      img.addEventListener('load',  function () { reveal(img); }, { once: true });
+      img.addEventListener('error', function () { reveal(img); }, { once: true });
+    }
   }
   function hydrateSlide(slide) {
     slide.querySelectorAll('source[data-srcset], img[data-src]').forEach(function (el) {
@@ -1239,21 +1410,14 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
     arm(slide.querySelector('img'));
   }
 
-  var pending = slides.filter(function (s) { return s.querySelector('[data-src], [data-srcset]'); });
-  var eager   = slides.filter(function (s) { return pending.indexOf(s) === -1; });
-
-  /* Stagger the eagerly-loaded slides so the opening row reveals left to right.
-     Every eager slide is armed — the count varies per artist. The first slide
-     is skipped because CSS never hides it. */
-  var step = 0;
-  eager.forEach(function (s) {
+  /* Stagger the initially visible slides so the row reveals left to right */
+  slides.slice(0, 4).forEach(function (s, i) {
     var img = s.querySelector('img');
-    if (!img || s === slides[0]) return;
-    img.style.setProperty('--reveal-delay', (step++ * 110) + 'ms');
-    arm(img);
+    if (img) { img.style.setProperty('--reveal-delay', (i * 110) + 'ms'); arm(img); }
   });
 
   /* Defer the rest until they approach the viewport */
+  var pending = slides.slice(4);
   if (!('IntersectionObserver' in window)) { pending.forEach(hydrateSlide); return; }
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
@@ -1262,6 +1426,36 @@ c223 -101 481 -300 829 -640 88 -85 237 -255 237 -269 0 -13 -144 -85 -230
   }, { rootMargin: '0px 900px 0px 900px' });
   pending.forEach(function (s) { io.observe(s); });
 })();
+</script>
+<script>
+/* Bio: on small screens show the first paragraph with a Read more toggle.
+   The full text stays in the page for search engines and screen readers. */
+(function () {
+  var block = document.querySelector('.bio-block');
+  var btn = block && block.querySelector('.bio-more');
+  if (!btn || block.querySelectorAll('.bio-text').length < 2) return;
+  block.classList.add('has-more', 'is-collapsed');
+  btn.addEventListener('click', function () {
+    var open = block.classList.toggle('is-collapsed') === false;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Read less' : 'Read more';
+  });
+})();
+</script>
+<script>
+/* Local preview only: when the site is opened straight from a folder
+   (file://), map clean URLs like /artists to their .html files.
+   Does nothing on the live site. */
+if (location.protocol === 'file:') {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="/"]');
+    if (!a) return;
+    e.preventDefault();
+    var p = a.getAttribute('href').split('#')[0];
+    var root = /\/artists\/[^\/]+\.html$/.test(location.pathname) ? '../' : './';
+    location.href = root + (p === '/' ? 'index.html' : p.slice(1) + '.html');
+  });
+}
 </script>
 </body>
 </html>

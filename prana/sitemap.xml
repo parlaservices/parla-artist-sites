@@ -1,68 +1,146 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pranatattoo.com/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/studio.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/studio</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/faqs.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/bookings</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pranatattoo.com/faqs</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/charlie-lund.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/charlie-lund</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-persian-battle-scene-chest-tattoo-in-black-and-grey-realism.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-ornate-skull-and-rose-tattoo-on-torso-in-illustrative-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-horse-and-grim-reaper-sleeve-tattoo-in-black-and-grey-reali.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-norse-mythology-leg-sleeve-tattoo-with-valkyrie-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-cherub-and-gothic-skull-leg-sleeve-tattoo-in-black-and-grey.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-calligraphic-lettering-and-joker-portrait-leg-tattoos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-full-back-tattoo-of-christ-in-gethsemane-in-black-and-grey.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-portrait-of-a-young-girl-forearm-tattoo-in-fine-line-realis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-geisha-and-japanese-pagoda-leg-sleeve-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/charlie/charlie-lund-full-chest-and-sleeve-tattoo-featuring-bear-lion-and-family.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/josh-marx.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/josh-marx</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-ornamental-floral-leg-sleeve-tattoo-in-fine-linework.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-symmetrical-ornamental-leg-tattoo-with-bold-black-linework.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-geometric-ornamental-sleeve-tattoo-on-forearm.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-hexagonal-dotwork-mandala-tattoo-on-torso.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-ornamental-linework-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-symmetrical-blackwork-ornamental-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-bold-ornamental-linework-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-detailed-symmetrical-tattoo-composition.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-fine-line-ornamental-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-ornamental-design-with-bold-black-anchors.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-symmetrical-fine-line-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-ornamental-composition-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-bold-linework-ornamental-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-geometric-ornamental-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/josh/josh-marx-symmetrical-ornamental-linework-tattoo.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/caroline-lindskov.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/caroline-lindskov</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-portrait-of-fine-line-dotwork-tattoo-artist-at-prana-t.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-lotus-mandala-fine-line-tattoo-on-upper-back.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-sun-and-moon-ornamental-fine-line-tattoo-on-forearm.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-symmetrical-fine-line-tattoos-across-both-hands-and-fo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-dotwork-floral-mandala-forearm-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-delicate-ornamental-fine-line-tattoo-on-ribs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-astrological-fine-line-dotwork-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-spiritual-symbol-fine-line-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-bespoke-dotwork-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/caroline/caroline-lindskov-fine-line-spiritual-tattoo.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/konrad-tomimura.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/konrad-tomimura</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-two-duelling-cowboy-figures-back-tattoo-in-blackwork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-sacred-heart-with-flames-and-crown-of-thorns-sternum-tat.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-chrome-robotic-figure-back-tattoo-in-fine-line.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-fine-line-wildflower-stem-tattoo-on-ribs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-bear-playing-golf-illustrative-fine-line-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-surreal-scene-of-two-figures-seated-at-a-table-illustrat.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-figure-framed-in-a-keyhole-blackwork-arm-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-figure-falling-from-a-ladder-blackwork-back-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-gothic-castle-and-script-forearm-sleeve-tattoo-in-fine-l.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-fine-line-flowers-in-a-greek-vase-forearm-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-hooded-figure-in-an-ornate-baroque-frame-blackwork-thigh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/konrad/konrad-tomimura-two-standing-figures-in-blackwork-on-ribs.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/chris-moit.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/chris-moit</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-classical-temple-columns-and-statue-forearm-sleeve-in-black-a.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-greek-philosopher-bust-helmet-and-crossed-swords-forearm-tatt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-wolf-and-woman-s-portrait-forearm-tattoo-in-black-and-grey-re.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-black-and-grey-forearm-tattoo-with-roman-numerals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-rose-and-broken-chain-forearm-tattoo-in-black-and-grey.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-spotted-shark-with-lily-upper-arm-tattoo-in-dotwork.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-fine-line-botanical-leaves-tattoo-on-leg.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-roses-dove-and-clock-full-sleeve-in-black-and-grey-realism.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/chris/chris-moit-fine-line-peonies-with-ornamental-centrepiece-back-tattoo.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/izzy-antonievich.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/izzy-antonievich</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-abstract-butterfly-wings-upper-back-tattoo-in-fine-line.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-chain-linked-scorpion-with-star-torso-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-chain-crescent-moon-and-star-freehand-tattoo-on-ribs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-ornamental-orchid-spine-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-abstract-fine-line-stars-shoulder-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-two-winged-horses-beneath-a-star-upper-back-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-butterfly-with-stars-and-flowing-linework-shoulder-tatt.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-sleeping-fawn-under-a-crescent-moon-with-ornamental-swi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-ride-or-die-lettering-with-two-faces-kissing-illustrati.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/izzy/izzy-antonievich-ornamental-script-hand-tattoo.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://pranatattoo.com/artists/louise-sargent.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://pranatattoo.com/artists/louise-sargent</loc>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-lilies-in-an-ornamental-vase-with-cherub.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-medusa-portrait-with-snakes-and-peonies.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-sun-and-crescent-moon-thigh-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-leopard-and-lilies-calf-tattoo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-floral-back-piece-with-peonies-and-trailing-blos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://pranatattoo.com/artists/img/louise/louise-sargent-fineline-valkyrie-tattoo-with-winged-helmet-spear-and-lau.jpg</image:loc></image:image>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
