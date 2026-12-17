@@ -60,6 +60,81 @@
   to = "/artists"
   status = 301
 
+# Old .html URLs -> clean URLs. force=true because the files exist and would
+# otherwise be served as they are.
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/studio.html"
+  to = "/studio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists.html"
+  to = "/artists"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faqs.html"
+  to = "/faqs"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bookings.html"
+  to = "/bookings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/caroline-lindskov.html"
+  to = "/artists/caroline-lindskov"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/charlie-lund.html"
+  to = "/artists/charlie-lund"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/chris-moit.html"
+  to = "/artists/chris-moit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/izzy-antonievich.html"
+  to = "/artists/izzy-antonievich"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/josh-marx.html"
+  to = "/artists/josh-marx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/konrad-tomimura.html"
+  to = "/artists/konrad-tomimura"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artists/louise-sargent.html"
+  to = "/artists/louise-sargent"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
 
